@@ -44,6 +44,7 @@ test("renders the interactive mission control demo", async () => {
   const html = await response.text();
   assert.match(html, /Quattro decisioni meritano attenzione oggi/);
   assert.match(html, /592 persone attendono un trattamento intensivo/);
+  assert.match(html, /Fundraising &amp; sostenibilità/);
   assert.match(html, /Chiedi a Jarvis/);
   assert.match(html, /DEMO · DATI AGGREGATI/);
 });

@@ -306,7 +306,7 @@ const views: Record<string, View> = {
     ],
   },
   sustainability: {
-    label: "Sostenibilità",
+    label: "Fundraising & sostenibilità",
     shortLabel: "Fundraising & people",
     eyebrow: "MISSION SUSTAINABILITY",
     title: "Risorse, persone e fiducia proteggono la continuità della missione.",
